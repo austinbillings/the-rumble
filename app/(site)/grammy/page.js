@@ -143,9 +143,7 @@ export default function GrammyPage() {
       <section className="section wrap">
         <div className="section-head">
           <div>
-            <p className="gr-kicker">Three albums, three nominations</p>
-            <h2 className="display">A GRAMMY<sup className="gr-reg">®</sup> Tradition</h2>
-            <p className="dim">Every one in {grammy.category}.</p>
+            <p className="gr-kicker">Three albums / Three nominations</p>
           </div>
         </div>
         <ol className="gr-history">
@@ -168,7 +166,7 @@ export default function GrammyPage() {
       <section className="section--tight wrap">
         <Reveal className="cta-band gr-cta">
           <h2 className="display">Spread the word</h2>
-          <p>Send this page to anyone who should hear <em>{grammy.album}</em>.</p>
+          <p>Click share below to copy this page's URL</p>
           <div className="gr-cta__btns">
             <a href={albumListenUrl} target="_blank" rel="noreferrer" className="btn btn--gold">
               Listen now <IconArrow style={{ width: 16, height: 16 }} />

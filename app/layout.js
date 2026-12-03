@@ -1,4 +1,4 @@
-import { Anton, Inter, UnifrakturMaguntia, Grenze_Gotisch } from "next/font/google";
+import { Anton, Inter, UnifrakturMaguntia, Manufacturing_Consent } from "next/font/google";
 import "./globals.css";
 
 const anton = Anton({
@@ -21,10 +21,10 @@ const unifraktur = UnifrakturMaguntia({
   display: "swap",
 });
 
-const grenzeGotisch = Grenze_Gotisch({
-  weight: ["400", "500", "700", "900"],
+const manufacturingConsent = Manufacturing_Consent({
+  weight: "400",
   subsets: ["latin"],
-  variable: "--font-grenze",
+  variable: "--font-manufacturing-consent",
   display: "swap",
 });
 
@@ -55,7 +55,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${anton.variable} ${inter.variable} ${unifraktur.variable} ${grenzeGotisch.variable}`}>
+    <html lang="en" className={`${anton.variable} ${inter.variable} ${unifraktur.variable} ${manufacturingConsent.variable}`}>
       <body>{children}</body>
     </html>
   );

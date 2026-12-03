@@ -15,8 +15,10 @@ Content lives in **Sanity**; `content/site.js` is the fallback + seed source (se
   title) is the aesthetic anchor.
 - **Aesthetic:** dark + blood red, cinematic, Blackletter display type.
 - **Typography (decided):**
-  - `Grenze Gotisch` → all display headings sitewide. Replaced `UnifrakturMaguntia`
-    (Sept 2026) — same gothic flavour, far more legible.
+  - `Manufacturing Consent` → all display headings sitewide (Dec 2026), via the
+    `--font-gothic` var. One weight only, so headings are 400 (no faux bold). Replaced
+    `Grenze Gotisch`, which had replaced `UnifrakturMaguntia` (Sept 2026). Lancelot and
+    Quattrocento were tried and passed over.
   - `UnifrakturMaguntia` → kept for the two lockup-like spots only: the navbar
     wordmark (`.brand`) and the homepage hero title (`.hero h1.display`).
   - `Anton` → still the `--font-display` fallback; used by the mobile menu links
