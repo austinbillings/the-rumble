@@ -41,8 +41,12 @@ export const metadata = {
     description:
       "Three-time Grammy-nominated New Orleans Mardi Gras Indian funk. New album Ain't No Dying nominated for Best Regional Roots Music Album.",
     type: "website",
-    images: ["/images/band/noe-studio-green.jpg"],
+    // GRAMMY voting season: every page's link preview shows the nomination
+    // graphic (the band is texting the URL to voters). Swap back to
+    // "/images/band/noe-studio-green.jpg" after the 69th GRAMMY Awards.
+    images: [{ url: "/images/grammy/og-grammy-nominee.jpg", width: 1800, height: 945, alt: "The Rumble, 69th GRAMMY Awards nominee for Best Regional Roots Music Album, Ain't No Dying" }],
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport = {

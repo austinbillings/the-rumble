@@ -16,6 +16,7 @@ export const band = {
 };
 
 export const nav = [
+  { label: "GRAMMYs", href: "/grammy" },
   // hideInNav: page stays live (and linked in the footer), just not in the navbar
   { label: "The Suit", href: "/suit", hideInNav: true },
   { label: "Shows", href: "/shows" },
@@ -48,6 +49,26 @@ export const bandsintownAppId = "js_therumbleband.com";
 // Smart links, used by the hero banner, the homepage album blade, and the Music page.
 export const albumListenUrl = "https://found.ee/aintnodying";
 export const singleListenUrl = "https://found.ee/secondline";
+
+// ---------------------------------------------------------------------------
+// GRAMMY — the /grammy landing page (69th GRAMMY Awards, voting season Dec 2026).
+// Code-only, like `nav`: it's a seasonal campaign page, not CMS content.
+// ---------------------------------------------------------------------------
+export const grammy = {
+  ordinal: "69th",
+  category: "Best Regional Roots Music Album",
+  album: "Ain't No Dying",
+  credit: "The Rumble ft. Big Chief Joseph Boudreaux Jr.",
+  votingNote: "Final-round voting opens December 10",
+  featuredVideo: { id: "FJWicosMd3s", title: "Second Line For Me", context: "Official music video · Lead single from Ain't No Dying" },
+  // The band's three nominations, all in this category, oldest first.
+  history: [
+    { ordinal: "66th", title: "Live at the Maple Leaf Bar", cover: "/images/album/maple-leaf.jpg" },
+    { ordinal: "67th", title: "Stories from the Battlefield", cover: "/images/album/stories-from-the-battlefield.jpg" },
+    { ordinal: "69th", title: "Ain't No Dying", cover: "/images/album/aint-no-dying.jpg", current: true },
+  ],
+  ogImage: "/images/grammy/og-grammy-nominee.jpg",
+};
 
 // ---------------------------------------------------------------------------
 // HOME

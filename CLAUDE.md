@@ -41,6 +41,12 @@ Content lives in **Sanity**; `content/site.js` is the fallback + seed source (se
   (`app/_components/BandsintownWidget.js`). The homepage tour blade instead fetches the
   next few dates server-side via `lib/bandsintown.js` (public REST API v3.1, `app_id` must
   carry the `js_` prefix) and falls back to a plain "View Tour Dates" band on any error.
+- **GRAMMY page:** `/grammy` (`app/(site)/grammy/page.js`, `/grammys` redirects there), content in
+  the code-only `grammy` export in `content/site.js`, styles in the `gr-` block at the end of
+  `globals.css`. The sitewide OG image in `app/layout.js` is temporarily the nomination graphic
+  (`public/images/grammy/og-grammy-nominee.jpg`, rendered from `nom-og.html` in the GroundUP
+  Dropbox "2026 Grammy/nominations/src"). After the 69th GRAMMYs: restore the band-photo OG
+  image and drop the "GRAMMYs" nav item.
 - **Mailing list:** `app/_components/NewsletterForm.js` (on `/contact`) posts to
   `app/api/subscribe/route.js`, which saves each signup to Sanity as a `subscriber` doc via
   `sanity/lib/writeClient.js` (needs `SANITY_API_WRITE_TOKEN`), and also forwards to
